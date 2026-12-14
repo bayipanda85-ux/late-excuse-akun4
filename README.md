@@ -12,7 +12,7 @@ One single-sentence excuse for being late, with a cat who promoted itself to man
 node main.ts
 ```
 
-Writes the entry (112 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
+Writes the entry (91 characters) to `/output/entry.txt`. Requires Node 22.18 or later; no dependencies, no network.
 
 ---
 
