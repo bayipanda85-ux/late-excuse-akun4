@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
-const ENTRY = "Sorry I'm late \u2014 I was ready early, but my cat sat on my shoes, made eye contact, and legally became my manager.";
+const ENTRY = "Sorry I'm late \u2014 my cat sat on my shoes, stared me down, and I don't argue with management.";
 const MAX_CHARS = 160;
 const OUTPUT_PATH = process.env.ENTRY_OUTPUT ?? "/output/entry.txt";
 
